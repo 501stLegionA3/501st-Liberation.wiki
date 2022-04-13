@@ -2,6 +2,12 @@
 
 BE A TEAM PLAYER.
 
+There must always be a commander present! If you're the only one on, congratulations sir!
+
+Commander approval is required for spawning vehicles. Don't waste other people's hard-earned credits.
+
+No backseat gaming.
+
 No unit restrictions, this is a public server you do not need to be a member of GARC to join. You must still abide by the rules set forth. You will be held accountable for your guests.
 
 Only use items that are from the 501st Auxillary Mod. (This is temporary until we determine balancing, update the arsenal, and, prevent crashing.)
