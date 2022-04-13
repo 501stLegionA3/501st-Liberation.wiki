@@ -24,6 +24,8 @@ Intentionally worsening the quality of your voice under the pretense of “impro
 You may not excessively or obnoxiously utilize a soundboard.
 If you are requested to stop using your soundboard by any personnel, you are required to stop.
 
+9. Do not sit in TFAR 11 unless you're in the game.
+
 ## **Full Unit Rules**
 Offical 501st Rules: [Rules](https://501stlegion-a3.com/wrapper/5/501st-unit-rules) 
 
