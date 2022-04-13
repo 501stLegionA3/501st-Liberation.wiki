@@ -2,9 +2,10 @@
 
 BE A TEAM PLAYER.
 
+No unit restrictions, this is a public server you do not need to be a member of GARC to join. You must still abide by the rules set forth. You will be accountable for your guests.
+
 Only use items that are from the 501st Auxillary Mod. (This is temporary until we determine balancing, update the arsenal, and, prevent crashing.)
 
-No unit restrictions, you do not need to be a member of GARC to join. You must still abide by the rules set forth.
 Kit restrictions have been lifted for this liberation server. 
 Qualification/MOS restrictions have been lifted for this liberation server. (If you want to pilot a LAAT, drive a Bantha, or conduct recon as an ARC you do not need to be a part of the respective detachment.)
 
