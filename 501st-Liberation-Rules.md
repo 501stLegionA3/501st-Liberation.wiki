@@ -1,4 +1,4 @@
-**General Ruleset**
+## **General Ruleset**
 
 BE A TEAM PLAYER.
 
