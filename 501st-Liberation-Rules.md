@@ -26,3 +26,6 @@ If you are requested to stop using your soundboard by any personnel, you are req
 
 ## **Full Unit Rules**
 Offical 501st Rules: [Rules](https://501stlegion-a3.com/wrapper/5/501st-unit-rules) 
+
+## **Gear Guide **
+This [link](https://docs.google.com/spreadsheets/d/1nxNcJtYuUOcfjh5yzNTuHDVoMfwe8VhSG-Oh-FD0fg0/edit#gid=1252526491)is to see exactly what goes into detachment kits if you'd like to copy one.
