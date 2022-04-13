@@ -2,7 +2,7 @@
 
 Server Information:
 
-[TeamSpeak Information](ts3.501stlegion-a3.com) 
+TeamSpeak Information: ts3.501stlegion-a3.com
 
 [Rules](https://github.com/501stLegionA3/501st-Liberation/wiki/501st-Liberation-Rules)
 
