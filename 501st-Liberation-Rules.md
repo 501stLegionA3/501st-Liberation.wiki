@@ -24,6 +24,8 @@ If you are requested to stop using your soundboard by any personnel, you are req
 
 8. Do not sit in TFAR 11 unless you're in the game.
 
+9. Do not AFK on the server longer than 30 minutes.
+
 ## **Full Unit Rules**
 Offical 501st Rules: [Rules](https://501stlegion-a3.com/wrapper/5/501st-unit-rules) 
 
